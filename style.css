@@ -1,0 +1,216 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Jost', Arial, sans-serif;
+  background: #faf5ec;
+  color: #2b2118;
+}
+
+h1, h2, h3, .marca-texto, .marca-rodape { font-family: 'Playfair Display', Georgia, serif; }
+
+/* ===== TOPO ===== */
+.topo {
+  background: #0d0b09;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 22px;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom: 1px solid #3a2c17;
+}
+.marca { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.marca-icone { font-size: 34px; filter: sepia(1) saturate(2.2) hue-rotate(-12deg) brightness(0.95); }
+.marca-texto {
+  color: #d8b36a;
+  font-size: 25px;
+  letter-spacing: 2px;
+  line-height: 1.1;
+  display: flex;
+  flex-direction: column;
+}
+.marca-texto small { font-size: 9px; letter-spacing: 4px; color: #b99b5f; font-family: 'Jost', sans-serif; }
+.menu { display: flex; gap: 30px; }
+.menu a { color: #f3ead9; text-decoration: none; font-size: 16px; padding-bottom: 4px; }
+.menu a.ativo { color: #d8b36a; border-bottom: 1px solid #d8b36a; }
+
+/* ===== BANNER ===== */
+.banner { position: relative; background: #0d0b09; color: #fff; overflow: hidden; }
+.banner-foto { width: 100%; height: 480px; object-fit: cover; object-position: right center; display: block; }
+.banner-sombra {
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(10,8,6,0.92) 0%, rgba(10,8,6,0.65) 45%, rgba(10,8,6,0.05) 78%);
+}
+.banner-texto {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; justify-content: center;
+  padding: 30px 42px; max-width: 620px;
+}
+.banner-script {
+  font-family: 'Great Vibes', cursive;
+  color: #d8b36a; font-size: 34px; margin-bottom: 6px;
+}
+.banner h1 { font-size: 58px; font-weight: 600; line-height: 1.12; color: #fdf8ee; }
+.banner h1 em { color: #d8b36a; }
+.banner-frase { margin: 20px 0 28px; font-size: 17px; font-weight: 300; line-height: 1.55; color: #f3ead9; max-width: 420px; }
+.botao-ouro {
+  align-self: flex-start;
+  background: linear-gradient(135deg, #e8cd8a, #c39a3f);
+  color: #241a08; text-decoration: none;
+  font-weight: 500; letter-spacing: 2px; font-size: 14px;
+  padding: 15px 30px; border-radius: 30px;
+  display: inline-flex; gap: 22px; align-items: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+}
+.pontinhos { display: flex; gap: 8px; margin-top: 30px; }
+.pontinhos span { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.55); }
+.pontinhos span.ativo { background: #d8b36a; }
+.selo-feito {
+  position: absolute; top: 26px; right: 26px;
+  border: 1px solid #c9a24b; border-radius: 10px;
+  color: #e8cd8a; text-align: center;
+  padding: 12px 16px; font-size: 13px; letter-spacing: 1px; line-height: 1.5;
+  background: rgba(13,11,9,0.45);
+}
+
+/* ===== PEÇAS / CONTAINER ===== */
+.secao { padding: 46px 18px 40px; text-align: center; }
+.colecao { letter-spacing: 6px; font-size: 13px; color: #8a6a2f; }
+.secao h2 { font-size: 38px; letter-spacing: 3px; font-weight: 600; margin: 10px 0 4px; }
+.linha-novelo { display: flex; align-items: center; justify-content: center; gap: 12px; color: #c9a24b; }
+.linha-novelo span { width: 90px; height: 1px; background: #d9c49a; }
+.secao-frase { color: #6f5f4b; margin: 10px 0 30px; font-size: 16px; }
+
+.container-wrap { position: relative; max-width: 1200px; margin: 0 auto; }
+.container-pecas {
+  display: flex; gap: 18px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 4px 2px 16px;
+  scrollbar-width: none;
+}
+.container-pecas::-webkit-scrollbar { display: none; }
+.seta {
+  position: absolute; top: 30%; z-index: 5;
+  width: 46px; height: 46px; border-radius: 50%;
+  border: 1px solid #c9a24b; background: #fffdf8; color: #a9821f;
+  font-size: 28px; line-height: 1; cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+.seta-esq { left: -8px; }
+.seta-dir { right: -8px; }
+
+.peca {
+  background: #fffdf8;
+  border: 1px solid #eadfc8;
+  border-radius: 18px;
+  overflow: hidden;
+  min-width: calc(25% - 14px);
+  scroll-snap-align: start;
+  box-shadow: 0 10px 24px rgba(90,65,25,0.10);
+  text-align: left;
+  display: flex; flex-direction: column;
+}
+.peca-foto { position: relative; }
+.peca-foto img { width: 100%; height: 240px; object-fit: cover; display: block; }
+.peca-info { padding: 18px 18px 20px; display: flex; flex-direction: column; flex: 1; }
+.peca h3 { font-size: 21px; font-weight: 600; margin-bottom: 5px; min-height: 52px; line-height: 1.25; }
+.detalhe { color: #7a6a55; font-size: 14px; margin-bottom: 8px; min-height: 42px; line-height: 1.45; }
+.preco { font-family: 'Jost', sans-serif; font-size: 25px; font-weight: 500; white-space: nowrap; letter-spacing: 0.3px; }
+.parcela { color: #7a6a55; font-size: 14px; margin: 3px 0 16px; white-space: nowrap; }
+.botao-encomendar {
+  margin-top: auto;
+  background: #14100c;
+  color: #d8b36a;
+  border: 1px solid #8a6a2f;
+  text-decoration: none;
+  text-align: center;
+  padding: 12px 10px;
+  border-radius: 10px;
+  display: block;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+.pontinhos-pecas { justify-content: center; margin: 8px 0 22px; }
+.pontinhos-pecas span { background: #ddd0b8; }
+.pontinhos-pecas span.ativo { background: #c9a24b; width: 26px; border-radius: 6px; }
+.ver-todas { color: #2b2118; text-decoration: none; letter-spacing: 2px; font-size: 14px; font-weight: 500; border-bottom: 1px solid #c9a24b; padding-bottom: 5px; }
+
+/* ===== VANTAGENS ===== */
+.vantagens {
+  background: #0d0b09; color: #f3ead9;
+  display: flex; justify-content: space-around; flex-wrap: wrap;
+  padding: 32px 18px; text-align: center;
+  border-top: 1px solid #c9a24b; border-bottom: 1px solid #c9a24b;
+}
+.vantagem { display: flex; flex-direction: column; gap: 5px; max-width: 260px; padding: 6px 18px; }
+.vantagem-icone { font-size: 30px; color: #d8b36a; }
+.vantagem strong { font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 600; }
+.vantagem span:last-child { font-size: 14px; color: #cfc0a4; }
+
+/* ===== ENCOMENDA / SOBRE ===== */
+.encomenda { background: #f6ecd9; text-align: center; padding: 42px 20px 46px; }
+.encomenda-script { font-family: 'Great Vibes', cursive; font-size: 38px; color: #a9821f; margin-bottom: 8px; }
+.encomenda p { color: #5d4f3c; margin-bottom: 24px; }
+.botao-vazado {
+  display: inline-block; text-decoration: none;
+  color: #2b2118; border: 1px solid #8a6a2f; border-radius: 30px;
+  padding: 14px 32px; letter-spacing: 2px; font-size: 14px; font-weight: 500;
+  background: rgba(255,255,255,0.35);
+}
+.sobre p { max-width: 640px; margin: 14px auto 0; line-height: 1.7; color: #5d4f3c; }
+
+/* ===== RODAPÉ ===== */
+.rodape { background: #0d0b09; color: #f3ead9; text-align: center; padding: 42px 20px 30px; }
+.marca-rodape { color: #d8b36a; font-size: 30px; letter-spacing: 3px; }
+.rodape-sub { letter-spacing: 4px; font-size: 11px; color: #b99b5f; margin: 6px 0 16px; }
+.rodape p { color: #cfc0a4; }
+.rodape-redes { display: flex; justify-content: center; gap: 70px; margin: 26px 0; }
+.rodape-redes a { color: #f3ead9; text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 14px; }
+.rede-icone {
+  width: 52px; height: 52px; border-radius: 50%;
+  border: 1px solid #c9a24b; color: #d8b36a;
+  display: flex; align-items: center; justify-content: center; font-size: 24px;
+}
+.credito { font-size: 13px; line-height: 1.8; border-top: 1px solid #3a2c17; padding-top: 18px; }
+.credito span { color: #d8b36a; }
+
+/* ===== CELULAR ===== */
+@media (max-width: 700px) {
+  .menu { display: none; }
+  .marca-texto { font-size: 20px; }
+  .banner-foto { height: 430px; }
+  .banner-texto { padding: 24px; max-width: 88%; }
+  .banner h1 { font-size: 42px; }
+  .banner-script { font-size: 30px; }
+  .banner-frase { font-size: 15px; max-width: 300px; }
+  .selo-feito { top: 16px; right: 14px; padding: 9px 11px; font-size: 11px; }
+  .secao h2 { font-size: 29px; }
+  .peca { min-width: 42%; }
+  .peca-foto img { height: 185px; }
+  .peca-info { padding: 14px; }
+  .peca h3 { font-size: 18px; min-height: 46px; }
+  .detalhe { font-size: 13px; min-height: 38px; }
+  .botao-encomendar { font-size: 14px; padding: 11px 6px; }
+  .preco { font-size: 21px; }
+  .parcela { font-size: 13px; }
+  .seta { width: 40px; height: 40px; font-size: 24px; }
+  .vantagem { max-width: 46%; padding: 6px 4px; }
+  .vantagem strong { font-size: 15px; }
+  .vantagem span:last-child { font-size: 12px; }
+  .rodape-redes { gap: 44px; }
+}
+
+
+.assinatura {
+  position: absolute;
+  right: 22px;
+  bottom: 16px;
+  font-family: 'Great Vibes', cursive;
+  font-size: 22px;
+  color: #e8cd8a;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.85), 0 0 22px rgba(0,0,0,0.6);
+  z-index: 3;
+}

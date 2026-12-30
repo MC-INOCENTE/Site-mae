@@ -1,0 +1,60 @@
+{
+  "produtos": [
+    {
+      "nome": "Bolsa Crochê Areia",
+      "descricao": "Fio 100% algodão • Alça em madeira",
+      "preco": "R$ 189,90",
+      "parcela": "ou 3x de R$ 63,30",
+      "imagem": "peca1.jpg"
+    },
+    {
+      "nome": "Caminho de Mesa Flor",
+      "descricao": "Fio barroco • 40 x 120 cm",
+      "preco": "R$ 119,90",
+      "parcela": "ou 3x de R$ 39,97",
+      "imagem": "peca2.jpg"
+    },
+    {
+      "nome": "Sousplat Terracota (Kit 4)",
+      "descricao": "Fio barbante • 35 cm cada",
+      "preco": "R$ 89,90",
+      "parcela": "ou 3x de R$ 29,97",
+      "imagem": "peca3.jpg"
+    },
+    {
+      "nome": "Amigurumi Coelhinha",
+      "descricao": "100% artesanal • 22 cm",
+      "preco": "R$ 79,90",
+      "parcela": "ou 3x de R$ 26,63",
+      "imagem": "peca4.jpg"
+    },
+    {
+      "nome": "Tapete Flor de Lis",
+      "descricao": "Fio barbante • 80 x 50 cm",
+      "preco": "R$ 149,90",
+      "parcela": "ou 3x de R$ 49,97",
+      "imagem": "peca5.jpg"
+    },
+    {
+      "nome": "Blusa Crochê Verão",
+      "descricao": "Fio de algodão • Sob medida",
+      "preco": "R$ 169,90",
+      "parcela": "ou 3x de R$ 56,63",
+      "imagem": "peca6.jpg"
+    },
+    {
+      "nome": "Jogo de Banheiro",
+      "descricao": "Fio barbante • 3 peças",
+      "preco": "R$ 129,90",
+      "parcela": "ou 3x de R$ 43,30",
+      "imagem": "peca7.jpg"
+    },
+    {
+      "nome": "Toalhinha Renda",
+      "descricao": "Fio fino • 30 x 30 cm",
+      "preco": "R$ 49,90",
+      "parcela": "ou 3x de R$ 16,63",
+      "imagem": "peca8.jpg"
+    }
+  ]
+}
