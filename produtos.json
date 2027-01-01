@@ -1,43 +1,43 @@
 {
   "produtos": [
     {
-      "nome": "Bolsa Crochê Areia",
-      "descricao": "Fio 100% algodão • Alça em madeira",
+      "nome": "Jogo de tapetes",
+      "descricao": "3 Peças",
       "imagem": "peca1.jpg"
     },
     {
-      "nome": "Caminho de Mesa Flor",
-      "descricao": "Fio barroco • 40 x 120 cm",
+      "nome": "Souplast",
+      "descricao": "Kit-Design em flor",
       "imagem": "peca2.jpg"
     },
     {
-      "nome": "Sousplat Terracota (Kit 4)",
-      "descricao": "Fio barbante • 35 cm cada",
+      "nome": "Souplast",
+      "descricao": "Kit-Rendado",
       "imagem": "peca3.jpg"
     },
     {
-      "nome": "Amigurumi Coelhinha",
-      "descricao": "100% artesanal • 22 cm",
+      "nome": "Trilho de mesa",
+      "descricao": "1 Peça ou Kit a combinar",
       "imagem": "peca4.jpg"
     },
     {
-      "nome": "Tapete Flor de Lis",
-      "descricao": "Fio barbante • 80 x 50 cm",
+      "nome": "Jogo de Tapete",
+      "descricao": "Kit-maravilha",
       "imagem": "peca5.jpg"
     },
     {
-      "nome": "Blusa Crochê Verão",
-      "descricao": "Fio de algodão • Sob medida",
+      "nome": "Trilho de Mesa",
+      "descricao": "Encanto",
       "imagem": "peca6.jpg"
     },
     {
-      "nome": "Jogo de Banheiro",
-      "descricao": "Fio barbante • 3 peças",
+      "nome": "Trilho de Mesa",
+      "descricao": "Flor branca com petalas verde",
       "imagem": "peca7.jpg"
     },
     {
-      "nome": "Toalhinha Renda",
-      "descricao": "Fio fino • 30 x 30 cm",
+      "nome": "Tapete",
+      "descricao": "Flores coloridas",
       "imagem": "peca8.jpg"
     }
   ]
