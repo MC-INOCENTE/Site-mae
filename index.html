@@ -41,7 +41,7 @@
   <p class="colecao">— ✦ &nbsp;COLEÇÃO&nbsp; ✦ —</p>
   <h2>PEÇAS EM DESTAQUE</h2>
   <div class="linha-novelo"><span></span>🧶<span></span></div>
-  <p class="secao-frase">Os queridinhos mais amados por nossas clientes</p>
+  <p class="secao-frase">Cada peça nasce de um pedido — nenhuma sai igual à outra</p>
 
   <div class="container-wrap">
     <button class="seta seta-esq" onclick="mover(-1)" aria-label="Anterior">‹</button>
@@ -57,7 +57,7 @@
 
 <section class="vantagens">
   <div class="vantagem"><span class="vantagem-icone">🧶</span><strong>Feito sob encomenda</strong><span>Cores e tamanhos personalizados</span></div>
-  <div class="vantagem"><span class="vantagem-icone">◆</span><strong>Pagamento via Pix</strong><span>5% de desconto no Pix</span></div>
+  <div class="vantagem"><span class="vantagem-icone">◆</span><strong>Pagamento via Pix</strong><span>Valor combinado na encomenda</span></div>
 </section>
 
 <section class="encomenda" id="encomendas">
@@ -68,7 +68,7 @@
 
 <section class="secao sobre" id="sobre">
   <h2>SOBRE</h2>
-  <p>Texto sobre a artesã entra aqui: quem faz, há quanto tempo faz crochê e o que ela mais gosta de criar.</p>
+  <p>Sânia Souza faz crochê como artista: cada pedido é um pedido, e cada peça nasce única, do jeito que a cliente sonhou. Nada aqui sai de prateleira — tudo é feito à mão, ponto a ponto, só pra você.</p>
 </section>
 
 <footer class="rodape">
@@ -102,8 +102,7 @@ fetch('produtos.json')
         '<div class="peca-info">' +
           '<h3>' + produto.nome + '</h3>' +
           '<p class="detalhe">' + produto.descricao + '</p>' +
-          '<p class="preco">' + produto.preco + '</p>' +
-          '<p class="parcela">' + produto.parcela + '</p>' +
+          '<p class="parcela">Feita sob encomenda</p>' +
           '<a class="botao-encomendar" target="_blank" href="https://wa.me/556192012150?text=' + mensagem + '">Encomendar 🛍</a>' +
         '</div>';
       container.appendChild(card);
